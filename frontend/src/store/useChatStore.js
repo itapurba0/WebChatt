@@ -150,7 +150,7 @@ export const useChatStore = create((set, get) => ({
       toast.error(error.response?.data?.message || "Failed to accept friend request");
     }
   },
-  /*************  ✨ Windsurf Command 🌟  *************/
+
   getFriendRequests: async () => {
     try {
       const res = await axiosInstance.get("/friends/requests");

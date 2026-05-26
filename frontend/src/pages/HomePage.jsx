@@ -8,8 +8,7 @@ import ChatContainer from "../components/ChatContainer";
 const HomePage = () => {
   const { selectedUser } = useChatStore();
   return (
-
-    <div className=" flex min-h-screen ">
+    <div className="flex min-h-screen">
       <Sidebar />
       {!selectedUser ? <NoChatSelected /> : <ChatContainer />}
     </div>
